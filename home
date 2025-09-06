@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Club d’échecs de Montmorency – Association loi 1901</title>
+  <meta name="description" content="Club d’échecs de Montmorency (Val d’Oise). Association loi 1901. Siège social : 12 rue Le Laboureur, 95160 Montmorency." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+  <style>
+    :root{
+      --bg:#0b0e0c; --text:#f6f6f6; --muted:#c2c8c5; --accent:#3fa66b; --accent2:#2b6a43; --card:#151a17;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    header{position:relative;display:flex;align-items:center;min-height:62vh;background:#000;overflow:hidden}
+    header::before{
+      content:"";position:absolute;inset:0;
+      background-image:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.65)),
+        url("IMAGE_FORET_MONTMORENCY"); /* Remplacer */
+      background-size:cover;background-position:center;
+      filter:saturate(1.05);
+    }
+    .hero-wrap{position:relative;z-index:2;max-width:1100px;margin:0 auto;padding:48px 24px}
+    .badge{display:inline-block;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);padding:6px 10px;border-radius:999px;font-size:12px;letter-spacing:.02em;color:var(--muted)}
+    h1{font-size:clamp(28px,5.5vw,48px);margin:.6rem 0 1rem;font-weight:800}
+    .sub{max-width:720px;color:var(--muted);font-size:clamp(14px,2.2vw,18px)}
+    .cta{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap}
+    .btn{background:var(--accent);color:#001e0e;padding:12px 18px;border-radius:10px;font-weight:700;border:none;cursor:pointer}
+    .btn.alt{background:transparent;border:1px solid rgba(255,255,255,.25);color:var(--text)}
+    nav{position:sticky;top:0;z-index:5;background:rgba(11,14,12,.85);backdrop-filter:blur(6px);border-bottom:1px solid rgba(255,255,255,.06)}
+    .nav-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:10px 16px}
+    .brand{display:flex;align-items:center;gap:10px}
+    .logo{width:36px;height:36px;border-radius:6px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#001e0e;font-weight:800}
+    .menu{display:flex;gap:16px;flex-wrap:wrap}
+    main{max-width:1100px;margin:0 auto;padding:40px 16px}
+    section{margin:40px 0;background:var(--card);border:1px solid rgba(255,255,255,.06);border-radius:14px;overflow:hidden}
+    .sec-head{padding:22px 20px;border-bottom:1px solid rgba(255,255,255,.06);display:flex;align-items:center;justify-content:space-between}
+    .sec-head h2{margin:0;font-size:22px}
+    .content{padding:18px 20px}
+    .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+    .card{background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.06);border-radius:12px;overflow:hidden}
+    .card img{display:block;width:100%;height:160px;object-fit:cover}
+    .card .pad{padding:12px}
+    .pill{display:inline-block;padding:4px 8px;border-radius:999px;background:rgba(255,255,255,.06);font-size:12px;color:var(--muted)}
+    footer{max-width:1100px;margin:0 auto;padding:40px 16px;color:var(--muted)}
+    .mini{font-size:13px}
+    .hero-note{position:absolute;bottom:10px;right:10px;color:rgba(255,255,255,.6);font-size:12px}
+    .banner{
+      display:grid;grid-template-columns:1.2fr 1fr;gap:0;min-height:300px
+    }
+    .banner .img{
+      background-image:linear-gradient(0deg,rgba(0,0,0,.15),rgba(0,0,0,.15)),url("IMAGE_ECHECS_SIMPLE"); /* Remplacer */
+      background-size:cover;background-position:center
+    }
+    .banner .txt{padding:20px}
+    @media (max-width:820px){.banner{grid-template-columns:1fr;min-height:auto}}
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="nav-inner">
+      <div class="brand">
+        <div class="logo">♟︎</div>
+        <div>
+          <strong>Club d’échecs de Montmorency</strong><br/>
+          <span class="mini">Association loi 1901</span>
+        </div>
+      </div>
+      <div class="menu">
+        <a href="#club">Le club</a>
+        <a href="#infos">Infos pratiques</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <header>
+    <div class="hero-wrap">
+      <span class="badge">Montmorency • Val d’Oise</span>
+      <h1>Jouer, progresser et partager aux échecs</h1>
+      <p class="sub">Bienvenue au club d’échecs de Montmorency, association loi 1901. Siège social : 12 rue Le Laboureur, 95160 Montmorency. Ouvert à tous les niveaux, de l’initiation à la compétition. </p>
+      <div class="cta">
+        <a class="btn" href="#infos">Voir les infos pratiques</a>
+        <a class="btn alt" href="#contact">Nous écrire</a>
+      </div>
+    </div>
+    <div class="hero-note mini">Photo : Forêt de Montmorency</div>
+  </header>
+
+  <main>
+    <section id="club">
+      <div class="sec-head">
+        <h2>Le club</h2>
+        <span class="pill">Convivial • Pédagogie • Compétition</span>
+      </div>
+      <div class="content">
+        <div class="banner">
+          <div class="img" role="img" aria-label="Échiquier minimaliste"></div>
+          <div class="txt">
+            <p>Le club rassemble juniors et adultes autour d’entraînements, parties libres et tournois amicaux. Encadrement bienveillant, progression à son rythme et esprit d’équipe. </p>
+            <ul>
+              <li>Initiation et perfectionnement</li>
+              <li>Rencontres amicales et interclubs</li>
+              <li>Ateliers tactiques et analyse de parties</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="infos">
+      <div class="sec-head">
+        <h2>Infos pratiques</h2>
+        <span class="pill">Montmorency</span>
+      </div>
+      <div class="content">
+        <div class="grid">
+          <div class="card">
+            <img src="IMAGE_FORET_CARTE" alt="Forêt de Montmorency" />
+            <div class="pad">
+              <strong>Adresse du siège</strong>
+              <p class="mini">12 rue Le Laboureur, 95160 Montmorency (Val d’Oise)</p>
+            </div>
+          </div>
+          <div class="card">
+            <img src="IMAGE_VILLE_MONTMORENCY" alt="Ville de Montmorency" />
+            <div class="pad">
+              <strong>Horaires</strong>
+              <p class="mini">Mercredi soir et samedi après-midi (à adapter selon calendrier).</p>
+            </div>
+          </div>
+          <div class="card">
+            <img src="IMAGE_ECHECS_DETAIL" alt="Pièces d’échecs" />
+            <div class="pad">
+              <strong>Niveaux</strong>
+              <p class="mini">Débutants, loisirs, compétiteurs. Essai gratuit possible.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="sec-head">
+        <h2>Contact</h2>
+        <span class="pill">Adhésions & Infos</span>
+      </div>
+      <div class="content">
+        <p>Pour toute question ou demande d’inscription, envoyer un e‑mail :</p>
+        <p><strong>contact@club-echecs-montmorency.fr</strong> <!-- Remplacer par l’adresse souhaitée --></p>
+        <p class="mini">Association loi 1901 • SIREN/SIRET si disponible • Mentions légales à ajouter.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="grid">
+      <div>
+        <strong>Club d’échecs de Montmorency</strong><br/>
+        <span class="mini">Association loi 1901 – Val d’Oise</span>
+      </div>
+      <div class="mini">© <span id="y"></span> Club d’échecs de Montmorency. Tous droits réservés.</div>
+      <div class="mini">Siège social : 12 rue Le Laboureur, 95160 Montmorency.</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
